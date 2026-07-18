@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dự án học tập - Digital Portfolio Kinh tế & Tài chính">
+  <title>Digital Portfolio | Dự án</title>
+
+  <!-- Google Fonts: Playfair Display (serif) + Inter (sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================
+       NAVBAR
+       ========================================================== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">
+        <span class="logo-icon">DP</span>
+        Digital Portfolio
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar-menu">
+        <li><a href="index.html">Giới thiệu</a></li>
+        <li><a href="projects.html" class="active">Dự án</a></li>
+        <li><a href="reflection.html">Tổng kết</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==========================================================
+       HERO BANNER — Projects
+       ========================================================== -->
+  <section class="projects-hero">
+    <div class="container">
+      <div class="projects-hero-content">
+        <span class="projects-hero-badge">DIGITAL PORTFOLIO</span>
+        <h1>
+          Các bài tập và<br>
+          <span class="highlight">Dự án đã thực hiện</span>
+        </h1>
+        <p>
+          Tổng hợp các sản phẩm và năng lực đã đạt được trong môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo, với góc nhìn ứng dụng vào lĩnh vực kinh tế và tài chính.
+        </p>
+      </div>
+    </div>
+    <div class="projects-hero-bg">
+      <span class="ph-bg-icon ph-icon-1">📘</span>
+      <span class="ph-bg-icon ph-icon-2">🤖</span>
+      <span class="ph-bg-icon ph-icon-3">📊</span>
+      <span class="ph-bg-icon ph-icon-4">💡</span>
+      <span class="ph-bg-icon ph-icon-5">🎯</span>
+      <span class="ph-bg-icon ph-icon-6">🔬</span>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       MAIN CONTENT — Two-Column Layout
+       ========================================================== -->
+  <section class="section projects-main-section">
+    <div class="container">
+      <div class="projects-two-col">
+
+        <!-- ========== LEFT COLUMN: Text + Skill Emojis ========== -->
+        <div class="projects-left-col">
+          <h2 class="projects-left-title">Danh mục dự án</h2>
+          <p class="projects-left-desc">
+            Trong học kỳ này, tôi đã hoàn thành <strong>6 bài tập</strong> thuộc các chủ đề khác nhau,
+            từ quản lý dữ liệu cơ bản đến ứng dụng AI có trách nhiệm. Mỗi bài tập là một
+            bước tiến trong việc làm chủ công nghệ số, qua đó nâng cao năng lực phân tích
+            và hiệu quả học tập trong ngành Kinh tế & Tài chính.
+          </p>
+
+          <!-- Skill Emoji Row (accent line) -->
+          <div class="projects-skill-emoji-row">
+            <span class="pse-emoji" title="Công nghệ số">🤖</span>
+            <span class="pse-emoji" title="Sáng tạo">💡</span>
+            <span class="pse-emoji" title="Tư duy phân tích">🧠</span>
+            <span class="pse-emoji" title="Dữ liệu">📊</span>
+            <span class="pse-emoji" title="Hợp tác">🤝</span>
+            <span class="pse-emoji" title="Đạo đức AI">⚖️</span>
+          </div>
+        </div>
+
+        <!-- ========== RIGHT COLUMN: Stats Cards + Project Grid ========== -->
+        <div class="projects-right-col">
+
+          <!-- Stats Cards Row (3 cards) -->
+          <div class="projects-stats-row">
+            <div class="project-stat-card reveal">
+              <div class="psc-icon">🤖</div>
+              <div class="psc-number" data-target="6" data-suffix="">6</div>
+              <div class="psc-label">Bài tập hoàn thành</div>
+            </div>
+            <div class="project-stat-card reveal reveal-delay-1">
+              <div class="psc-icon">📈</div>
+              <div class="psc-number" data-target="100" data-suffix="%">100%</div>
+              <div class="psc-label">Tiến độ học phần</div>
+            </div>
+            <div class="project-stat-card reveal reveal-delay-2">
+              <div class="psc-icon">📦</div>
+              <div class="psc-number" data-target="6" data-suffix="">6</div>
+              <div class="psc-label">Sản phẩm học tập</div>
+            </div>
+          </div>
+
+          <!-- Project Grid (2 rows x 3 columns) -->
+          <div class="projects-grid-2x3">
+
+            <!-- Project 1 -->
+            <div class="project-thumb-card reveal">
+              <div class="ptc-thumb" style="background: linear-gradient(135deg, #1B4332, #2D6A4F);">
+                <span class="ptc-thumb-icon">🗂️</span>
+              </div>
+              <div class="ptc-body">
+                <h4 class="ptc-title">Tổ chức & Quản lý Dữ liệu</h4>
+                <p class="ptc-desc">Xây dựng hệ thống lưu trữ và quản lý dữ liệu học tập một cách khoa học, có hệ thống.</p>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-thumb-card reveal reveal-delay-1">
+              <div class="ptc-thumb" style="background: linear-gradient(135deg, #2D6A4F, #40916C);">
+                <span class="ptc-thumb-icon">🔍</span>
+              </div>
+              <div class="ptc-body">
+                <h4 class="ptc-title">Khai thác Thông tin Học thuật</h4>
+                <p class="ptc-desc">Khai thác và đánh giá các nguồn dữ liệu học thuật phục vụ nghiên cứu kinh tế.</p>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-thumb-card reveal reveal-delay-2">
+              <div class="ptc-thumb" style="background: linear-gradient(135deg, #D4A017, #B8860B);">
+                <span class="ptc-thumb-icon">✍️</span>
+              </div>
+              <div class="ptc-body">
+                <h4 class="ptc-title">Tối ưu Prompt với AI</h4>
+                <p class="ptc-desc">Phát triển kỹ năng Prompt Engineering để nâng cao hiệu suất làm việc với công cụ AI.</p>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-thumb-card reveal reveal-delay-3">
+              <div class="ptc-thumb" style="background: linear-gradient(135deg, #1B4332, #D4A017);">
+                <span class="ptc-thumb-icon">🤝</span>
+              </div>
+              <div class="ptc-body">
+                <h4 class="ptc-title">Cộng tác trực tuyến</h4>
+                <p class="ptc-desc">Phối hợp nhóm và quản lý tiến độ dự án qua các nền tảng số chuyên nghiệp.</p>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-thumb-card reveal reveal-delay-4">
+              <div class="ptc-thumb" style="background: linear-gradient(135deg, #40916C, #D4A017);">
+                <span class="ptc-thumb-icon">🎨</span>
+              </div>
+              <div class="ptc-body">
+                <h4 class="ptc-title">AI hỗ trợ Sáng tạo Nội dung</h4>
+                <p class="ptc-desc">Ứng dụng AI tạo sinh để xây dựng, hoàn thiện và tối ưu hóa các sản phẩm nội dung số.</p>
+              </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-thumb-card reveal">
+              <div class="ptc-thumb" style="background: linear-gradient(135deg, #B8860B, #2D6A4F);">
+                <span class="ptc-thumb-icon">⚖️</span>
+              </div>
+              <div class="ptc-body">
+                <h4 class="ptc-title">Đạo đức & Trách nhiệm AI</h4>
+                <p class="ptc-desc">Xây dựng khung nguyên tắc sử dụng AI có trách nhiệm trong học tập và nghiên cứu.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       DETAILED PROJECT LIST
+       ========================================================== -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Chi tiết bài tập</h2>
+      <p class="section-subtitle">6 bài tập đã hoàn thành trong học kỳ</p>
+
+      <div class="project-grid-2">
+
+        <!-- Bài 1 -->
+        <div class="project-card-lg reveal">
+          <div class="pclg-image">
+            <div class="pclg-icon-wrapper">
+              <span class="pclg-icon">🗂️</span>
+            </div>
+            <div class="pclg-number">01</div>
+          </div>
+          <div class="pclg-body">
+            <h3 class="pclg-title">Bài tập 1 của mục 1.4:<br>Thao tác cơ bản với tệp tin và thư mục</h3>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Mục tiêu</h4>
+              <p class="pclg-text">Rèn luyện kỹ năng tổ chức dữ liệu, xây dựng hệ thống lưu trữ học tập khoa học, tạo tiền đề cho việc quản lý thông tin hiệu quả trong công tác phân tích kinh tế.</p>
+            </div>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Quá trình thực hiện</h4>
+              <ul class="pclg-list">
+                <li>Thiết kế cấu trúc thư mục theo niên khóa, học kỳ và môn học.</li>
+                <li>Xây dựng quy tắc đặt tên tệp thống nhất, dễ tra cứu.</li>
+                <li>Tiến hành phân loại, sắp xếp và đánh chỉ mục dữ liệu.</li>
+                <li>Chụp ảnh minh họa hệ thống thư mục hoàn chỉnh.</li>
+              </ul>
+            </div>
+            <a href="assets/pdf/bai1-may-tinh-va-thiet-bi-ngoai-vi.pdf" class="btn-pdf" target="_blank" rel="noopener noreferrer">
+              <span class="btn-pdf-icon">📄</span>
+              Xem PDF
+            </a>
+          </div>
+        </div>
+
+        <!-- Bài 2 -->
+        <div class="project-card-lg reveal reveal-delay-1">
+          <div class="pclg-image pclg-image-alt1">
+            <div class="pclg-icon-wrapper">
+              <span class="pclg-icon">🔍</span>
+            </div>
+            <div class="pclg-number">02</div>
+          </div>
+          <div class="pclg-body">
+            <h3 class="pclg-title">Bài tập 2 của mục 2.4:<br>Tìm kiếm và đánh giá thông tin học thuật</h3>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Mục tiêu</h4>
+              <p class="pclg-text">Nâng cao kỹ năng khai thác và thẩm định nguồn thông tin học thuật phục vụ cho hoạt động nghiên cứu và phân tích kinh tế.</p>
+            </div>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Quá trình thực hiện</h4>
+              <ul class="pclg-list">
+                <li>Xác định bộ từ khóa nghiên cứu theo chủ đề kinh tế – tài chính.</li>
+                <li>Sử dụng các toán tử tìm kiếm nâng cao trên Google Scholar.</li>
+                <li>Khai thác cơ sở dữ liệu học thuật uy tín.</li>
+                <li>Đánh giá độ tin cậy của nguồn thông tin theo mô hình CRAAP.</li>
+              </ul>
+            </div>
+            <a href="assets/pdf/bai2-khai-thac-du-lieu-va-thong-tin.pdf" class="btn-pdf" target="_blank" rel="noopener noreferrer">
+              <span class="btn-pdf-icon">📄</span>
+              Xem PDF
+            </a>
+          </div>
+        </div>
+
+        <!-- Bài 3 -->
+        <div class="project-card-lg reveal reveal-delay-2">
+          <div class="pclg-image pclg-image-alt2">
+            <div class="pclg-icon-wrapper">
+              <span class="pclg-icon">✍️</span>
+            </div>
+            <div class="pclg-number">03</div>
+          </div>
+          <div class="pclg-body">
+            <h3 class="pclg-title">Bài tập 2 của mục 3.4:<br>Viết Prompt hiệu quả cho các tác vụ học tập</h3>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Mục tiêu</h4>
+              <p class="pclg-text">Phát triển kỹ năng xây dựng Prompt nhằm tối ưu hóa chất lượng đầu ra từ các công cụ AI, nâng cao hiệu suất học tập và nghiên cứu.</p>
+            </div>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Quá trình thực hiện</h4>
+              <ul class="pclg-list">
+                <li>Xác định chủ đề học tập và mục tiêu đầu ra mong muốn.</li>
+                <li>Áp dụng mô hình CLEAR để cải tiến chất lượng Prompt.</li>
+                <li>Thử nghiệm trên các nền tảng AI khác nhau.</li>
+                <li>Đánh giá và so sánh kết quả trước và sau khi tối ưu.</li>
+              </ul>
+            </div>
+            <a href="assets/pdf/bai3-tong-quan-ve-tri-tue-nhan-tao.pdf" class="btn-pdf" target="_blank" rel="noopener noreferrer">
+              <span class="btn-pdf-icon">📄</span>
+              Xem PDF
+            </a>
+          </div>
+        </div>
+
+        <!-- Bài 4 -->
+        <div class="project-card-lg reveal reveal-delay-3">
+          <div class="pclg-image pclg-image-alt3">
+            <div class="pclg-icon-wrapper">
+              <span class="pclg-icon">🤝</span>
+            </div>
+            <div class="pclg-number">04</div>
+          </div>
+          <div class="pclg-body">
+            <h3 class="pclg-title">Bài tập 3 của mục 4.4:<br>Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h3>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Mục tiêu</h4>
+              <p class="pclg-text">Rèn luyện kỹ năng phối hợp nhóm và quản lý tiến độ dự án thông qua các nền tảng cộng tác số chuyên nghiệp.</p>
+            </div>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Quá trình thực hiện</h4>
+              <ul class="pclg-list">
+                <li>Lựa chọn công cụ quản lý dự án phù hợp với quy mô nhóm.</li>
+                <li>Thiết lập không gian làm việc chung và phân quyền truy cập.</li>
+                <li>Phân bổ nguồn lực và theo dõi tiến độ công việc.</li>
+                <li>Ghi nhận minh chứng quá trình cộng tác trực tuyến.</li>
+              </ul>
+            </div>
+            <a href="assets/pdf/bai4-giao-tiep-va-hop-tac-trong-moi-truong-so.pdf" class="btn-pdf" target="_blank" rel="noopener noreferrer">
+              <span class="btn-pdf-icon">📄</span>
+              Xem PDF
+            </a>
+          </div>
+        </div>
+
+        <!-- Bài 5 -->
+        <div class="project-card-lg reveal reveal-delay-4">
+          <div class="pclg-image pclg-image-alt4">
+            <div class="pclg-icon-wrapper">
+              <span class="pclg-icon">🎨</span>
+            </div>
+            <div class="pclg-number">05</div>
+          </div>
+          <div class="pclg-body">
+            <h3 class="pclg-title">Bài tập 2 của mục 5.4:<br>Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h3>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Mục tiêu</h4>
+              <p class="pclg-text">Ứng dụng AI tạo sinh trong việc xây dựng, tối ưu hóa và hoàn thiện các sản phẩm nội dung phục vụ học tập và nghiên cứu kinh tế.</p>
+            </div>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Quá trình thực hiện</h4>
+              <ul class="pclg-list">
+                <li>Xác định chủ đề và mục tiêu của sản phẩm nội dung.</li>
+                <li>Sử dụng AI để phát triển ý tưởng và tạo hình ảnh minh họa.</li>
+                <li>Hiệu chỉnh và bổ sung nội dung mang dấu ấn cá nhân.</li>
+                <li>Hoàn thiện sản phẩm kèm nhật ký Prompt đã sử dụng.</li>
+              </ul>
+            </div>
+            <a href="assets/pdf/bai5-sang-tao-noi-dung-so.pdf" class="btn-pdf" target="_blank" rel="noopener noreferrer">
+              <span class="btn-pdf-icon">📄</span>
+              Xem PDF
+            </a>
+          </div>
+        </div>
+
+        <!-- Bài 6 -->
+        <div class="project-card-lg reveal">
+          <div class="pclg-image pclg-image-alt5">
+            <div class="pclg-icon-wrapper">
+              <span class="pclg-icon">⚖️</span>
+            </div>
+            <div class="pclg-number">06</div>
+          </div>
+          <div class="pclg-body">
+            <h3 class="pclg-title">Bài tập 4 của mục 6.4:<br>Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h3>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Mục tiêu</h4>
+              <p class="pclg-text">Xây dựng nhận thức và khung nguyên tắc sử dụng AI một cách minh bạch, có trách nhiệm trong môi trường học thuật.</p>
+            </div>
+            <div class="pclg-section">
+              <h4 class="pclg-label">Quá trình thực hiện</h4>
+              <ul class="pclg-list">
+                <li>Nghiên cứu các chính sách và quy định về sử dụng AI trong giáo dục.</li>
+                <li>Phân tích các vấn đề đạo đức và liêm chính học thuật liên quan đến AI.</li>
+                <li>Xây dựng bộ nguyên tắc sử dụng AI cá nhân làm kim chỉ nam trong học tập.</li>
+                <li>Thiết kế ấn phẩm trực quan tuyên truyền sử dụng AI có trách nhiệm.</li>
+              </ul>
+            </div>
+            <a href="assets/pdf/bai6-an-toan-va-liem-chinh-hoc-thuat.pdf" class="btn-pdf" target="_blank" rel="noopener noreferrer">
+              <span class="btn-pdf-icon">📄</span>
+              Xem PDF
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FOOTER
+       ========================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">Digital Portfolio</div>
+        <div class="footer-divider"></div>
+        <p class="footer-text">© 2026 Digital Portfolio</p>
+        <p class="footer-sub">Economics & Finance Focus</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
